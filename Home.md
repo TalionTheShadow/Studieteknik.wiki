@@ -5,4 +5,16 @@
 
 ### Markdown: [Tutorial](https://www.markdowntutorial.com/)
 
-## [Headers](https://github.com/TalionTheShadow/Markdown/blob/main/F%C3%B8rste%20opgave..PNG)
+## [Italics and bold](https://github.com/TalionTheShadow/Markdown/blob/main/F%C3%B8rste%20opgave..PNG)
+
+## [Headers](https://github.com/TalionTheShadow/Markdown/blob/main/Anden%20opgave..PNG)
+
+## [Links](https://github.com/TalionTheShadow/Markdown/blob/main/Tredje%20opgave..PNG)
+
+## [Images](https://github.com/TalionTheShadow/Markdown/blob/main/Fjerde%20opgave..PNG)
+
+## [Blockquotes](https://github.com/TalionTheShadow/Markdown/blob/main/Femte%20opgave..PNG)
+
+## [Lists](https://github.com/TalionTheShadow/Markdown/blob/main/Sjette%20opgave..PNG)
+
+## [Paragraphs](https://github.com/TalionTheShadow/Markdown/blob/main/Syvende%20opgave..PNG)
