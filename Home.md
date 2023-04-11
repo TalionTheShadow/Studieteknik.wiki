@@ -5,4 +5,4 @@
 
 ### Markdown: [Tutorial](https://www.markdowntutorial.com/)
 
-## ![Headers](https://github.com/TalionTheShadow/Studieteknik/wiki/Billeder)
+## [Headers](https://github.com/TalionTheShadow/Studieteknik/wiki/Billeder)
