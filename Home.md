@@ -19,6 +19,9 @@
 
 ## [Paragraphs](https://github.com/TalionTheShadow/Markdown/blob/main/Syvende%20opgave..PNG)
 
-### Softwareudviklingsmodeller
+## Softwareudviklingsmodeller
 
-### User story
+* I øvelse 1/2 er Scenarie 3 bedst til Vandfaldsmodellen fordi at den har mest at gøre med design. 
+* Alle 3 scenarier kan bruge Agile.
+
+## User story
