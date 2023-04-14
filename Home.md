@@ -26,7 +26,9 @@
 ## User story
 
 Brugeren præsenteres for en menu
+
 Menuen har 3 valgmuligheder
+
 * Søg efter fag (tast 1)
 * Søg på lærerer (tast 2)
 * Søg på elever (tast 3)
