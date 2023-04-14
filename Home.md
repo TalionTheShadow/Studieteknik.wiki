@@ -25,4 +25,4 @@
 * Scenarie 2 og 3 kan man bruge Agile til.
 ## User story
 
-## [Use case](https://github.com/TalionTheShadow/Use-case-til-Studieteknik.git)
+## [Use case](https://github.com/TalionTheShadow/Use-case-til-Studieteknik/blob/main/use%20case%20billede.PNG)
