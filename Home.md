@@ -21,8 +21,7 @@
 
 ## Softwareudviklingsmodeller
 
-* I øvelse 1/2 er Scenarie 3 bedst til Vandfaldsmodellen fordi at den har mest at gøre med design. 
-* Alle 3 scenarier kan bruge Agile.
-
+* I øvelse 1/2 er Scenarie 1 bedst til Vandfaldsmodellen
+* Scenarie 2 og 3 kan man bruge Agile til.
 ## User story
 
