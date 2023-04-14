@@ -25,3 +25,4 @@
 * Scenarie 2 og 3 kan man bruge Agile til.
 ## User story
 
+## Use case
