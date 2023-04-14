@@ -29,7 +29,7 @@ Brugeren præsenteres for en menu
 Menuen har 3 valgmuligheder
 * Søg efter fag (tast 1)
 * Søg på lærerer (tast 2)
-* Søg på elever (tast 3)
-Brugeren vælger en mulighed og programmet spørger efter tekst.
-Programmet giver resultat.
+* Søg på elever (tast 3)  
+  Brugeren vælger en mulighed og programmet spørger efter tekst.  
+  Programmet giver resultat.
 ## [Use case](https://github.com/TalionTheShadow/Use-case-til-Studieteknik/blob/main/use%20case%20billede.PNG)
