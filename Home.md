@@ -24,6 +24,7 @@
 * I øvelse 1/2 er Scenarie 1 bedst til Vandfaldsmodellen
 * Scenarie 2 og 3 kan man bruge Agile til.
 ## User story
+
 Brugeren præsenteres for en menu
 Menuen har 3 valgmuligheder
 * Søg efter fag (tast 1)
