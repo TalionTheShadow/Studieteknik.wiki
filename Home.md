@@ -1,6 +1,8 @@
 # Studieteknik
 
 
+[Noter til Thomas Franks 10 Steps]()
+
 [Se målpinde](https://github.com/TalionTheShadow/Studieteknik/wiki/M%C3%A5lpinde)
 
 ### Markdown: [Tutorial](https://www.markdowntutorial.com/)
