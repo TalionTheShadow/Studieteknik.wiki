@@ -27,4 +27,4 @@
 
 ## [Use case](https://github.com/TalionTheShadow/Use-case-til-Studieteknik/blob/main/use%20case%20billede.PNG)
 
-## [Wireframe]()
+## [Wireframe](https://github.com/TalionTheShadow/Studieteknik/wiki/Wireframe)
