@@ -29,4 +29,4 @@
 
 ## [Wireframe](https://github.com/TalionTheShadow/Studieteknik/wiki/Wireframe)
 
-## [Mockup]()
+## [Mockup](https://github.com/TalionTheShadow/Studieteknik/wiki/Mockup)
