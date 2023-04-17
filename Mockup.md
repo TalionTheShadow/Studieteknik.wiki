@@ -1,1 +1,1 @@
-![Udklip](https://user-images.githubusercontent.com/113335240/232597378-fae7f687-2e28-4066-9401-fb62dac2d428.PNG)
+![Unavngivet](https://user-images.githubusercontent.com/113335240/232597518-5a127b90-6f53-4689-b62c-38b9bdc4e6e0.png)
